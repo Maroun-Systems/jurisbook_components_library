@@ -22,13 +22,14 @@
                 <div class="nav-solutions" id="solutions-menu-wrapper">
                     <button id="solutions-menu-button" type="button" class="nav-solutions-button hover:text-brand-orange transition duration-300" aria-expanded="false" aria-controls="solutions-menu" aria-haspopup="true"><span data-i18n="nav_solutions">Soluciones</span> <span class="nav-solutions-arrow" aria-hidden="true">&#9662;</span></button>
                     <div id="solutions-menu" class="nav-dropdown-menu invisible absolute left-1/2 top-full z-30 mt-3 w-56 -translate-x-1/2 translate-y-2 rounded-2xl border border-white/10 bg-brand-dark/95 p-2 opacity-0 pointer-events-none shadow-2xl backdrop-blur-xl transition duration-200">
-                        <a href="https://directory.jurisbook.com/" class="block rounded-xl px-4 py-3 text-sm text-slate-200 hover:bg-white/5 hover:text-brand-orange transition" data-i18n="nav_solutions_directory">JB DIRECTORY</a>
-                        <!-- Academy: no public host yet (academy.jurisbook.com is NXDOMAIN since the
-                             2026-09-11 tunnel re-key) -> the solutions section. Elite: sales-led, its
-                             tiers and quote CTA are on the store until elite.jurisbook.com routes. -->
-                        <a href="https://www.jurisbook.com/#soluciones" class="block rounded-xl px-4 py-3 text-sm text-slate-200 hover:bg-white/5 hover:text-brand-orange transition" data-i18n="nav_solutions_academy">JB ACADEMY</a>
-                        <a href="https://professional.jurisbook.com/" class="block rounded-xl px-4 py-3 text-sm text-slate-200 hover:bg-white/5 hover:text-brand-orange transition" data-i18n="nav_solutions_firm360">JB PROFESSIONAL 360</a>
-                        <a href="https://store.jurisbook.com/" class="block rounded-xl px-4 py-3 text-sm text-slate-200 hover:bg-white/5 hover:text-brand-orange transition" data-i18n="nav_solutions_orchestrator">JB ELITE</a>
+                        <a href="/directorio" class="block rounded-xl px-4 py-3 text-sm text-slate-200 hover:bg-white/5 hover:text-brand-orange transition" data-i18n="nav_solutions_directory">JB DIRECTORY</a>
+                        <!-- Lineup of 2026-12-01: the Directory lives on the gate (/directorio,
+                             root-relative so each consumer's SITE_BASE resolves it); Academy and
+                             Professional 360 are the student and professional entries of the one
+                             app; firms are sales-led (no JB Elite rebrand). -->
+                        <a href="https://app.jurisbook.com/student" class="block rounded-xl px-4 py-3 text-sm text-slate-200 hover:bg-white/5 hover:text-brand-orange transition" data-i18n="nav_solutions_academy">JB ACADEMY</a>
+                        <a href="https://app.jurisbook.com/pro360" class="block rounded-xl px-4 py-3 text-sm text-slate-200 hover:bg-white/5 hover:text-brand-orange transition" data-i18n="nav_solutions_firm360">JB PROFESSIONAL 360</a>
+                        <a href="mailto:sales@jurisbook.com?subject=Jurisbook%20para%20firmas" class="block rounded-xl px-4 py-3 text-sm text-slate-200 hover:bg-white/5 hover:text-brand-orange transition" data-i18n="nav_solutions_orchestrator">PARA FIRMAS</a>
                     </div>
                 </div>
 
@@ -67,10 +68,10 @@
             </div>
             <div class="space-y-3 rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-4">
                 <span class="text-[11px] tracking-[0.2em] text-slate-400" data-i18n="nav_solutions">Soluciones</span>
-                <a href="https://directory.jurisbook.com/" class="block hover:text-brand-orange" data-i18n="nav_solutions_directory">JB DIRECTORY</a>
-                <a href="https://www.jurisbook.com/#soluciones" class="block hover:text-brand-orange" data-i18n="nav_solutions_academy">JB ACADEMY</a>
-                <a href="https://professional.jurisbook.com/" class="block hover:text-brand-orange" data-i18n="nav_solutions_firm360">JB PROFESSIONAL 360</a>
-                <a href="https://store.jurisbook.com/" class="block hover:text-brand-orange" data-i18n="nav_solutions_orchestrator">JB ELITE</a>
+                <a href="/directorio" class="block hover:text-brand-orange" data-i18n="nav_solutions_directory">JB DIRECTORY</a>
+                <a href="https://app.jurisbook.com/student" class="block hover:text-brand-orange" data-i18n="nav_solutions_academy">JB ACADEMY</a>
+                <a href="https://app.jurisbook.com/pro360" class="block hover:text-brand-orange" data-i18n="nav_solutions_firm360">JB PROFESSIONAL 360</a>
+                <a href="mailto:sales@jurisbook.com?subject=Jurisbook%20para%20firmas" class="block hover:text-brand-orange" data-i18n="nav_solutions_orchestrator">PARA FIRMAS</a>
             </div>
 
 
